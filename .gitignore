@@ -1,0 +1,27 @@
+# Binary
+akv-to-op
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Secrets / config
+.env
+.env.*
+config.yaml
+
+# OS
+.DS_Store
+Thumbs.db
